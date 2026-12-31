@@ -11,6 +11,8 @@ import Process from '@/components/Process'
 import CTABand from '@/components/CTABand'
 import servicesData from '@/public/data/services.json'
 import SEO from '@/components/SEO'
+import { breadcrumbSchema, serviceSchema } from '@/lib/site'
+import { COLEGIOS_DEMO } from '@/components/Colegios'
 import { ChargeVetaMark, CHARGEVETA_URL, CHARGEVETA_DEMO } from '@/components/ChargeVeta'
 
 const chargevetaPoints = [
@@ -59,9 +61,13 @@ const Services = () => {
   return (
     <>
       <SEO
-        title="Our Services — AppMe Soft Pvt Ltd."
-        description="Product development, IT consulting, cloud solutions, DevOps engineering, cyber security and data/AI services from AppMe Soft Pvt Ltd, plus the ChargeVeta EV charging and Colegios school management platforms."
-        ogUrl="https://appme.in/services"
+        title="Product Development, Cloud &amp; AI Services | AppMe Soft"
+        description="Product development, IT consulting, cloud, DevOps, cyber security and data/AI services from the Delhi team behind ChargeVeta and Colegios."
+        path="/services"
+        schema={[
+          breadcrumbSchema('Services', '/services'),
+          ...servicesData.map((s) => serviceSchema(s.title, s.des)),
+        ]}
       />
 
       <Navbar />
@@ -204,7 +210,7 @@ const Services = () => {
                         <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                       </a>
                       <a
-                        href="https://wa.me/917838160389"
+                        href={COLEGIOS_DEMO}
                         target="_blank"
                         rel="noopener noreferrer"
                         className="btn-ghost-dark w-full sm:w-auto"

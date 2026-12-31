@@ -15,6 +15,10 @@ import {
 import { FiArrowUpRight } from 'react-icons/fi'
 import Reveal from './Reveal'
 
+export const COLEGIOS_DEMO =
+  'https://wa.me/917838160389?text=' +
+  encodeURIComponent("Hello, I'd like a demo of Colegios for our school.")
+
 const features = [
   { Icon: FaRobot, label: 'AI assistant, in Hindi or English', tint: 'bg-brand-saffron/10 text-brand-saffron-dark' },
   { Icon: FaMagic, label: 'AI lesson plans & papers', tint: 'bg-brand-blue/10 text-brand-blue' },
@@ -95,7 +99,7 @@ const Colegios = () => {
                   <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                 </a>
                 <a
-                  href="https://wa.me/917838160389"
+                  href={COLEGIOS_DEMO}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-ghost-dark w-full sm:w-auto"
@@ -109,7 +113,7 @@ const Colegios = () => {
               <div className="relative mt-10 h-48 overflow-hidden rounded-3xl ring-1 ring-white/25 mdl:h-56">
                 <Image
                   src="/assets/images/backgrounds/cologeos-bg.jpg"
-                  alt="Students in a classroom using Colegios"
+                  alt="Students listening to a teacher in a classroom"
                   fill
                   sizes="(max-width: 1024px) 100vw, 50vw"
                   className="object-cover"

@@ -1,0 +1,453 @@
+{
+  "skills": {
+    "ab-testing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "c8fa3365ea4bef38dacea19b04ec8490ceebff212663230be9a19a5742446ece",
+      "installMode": "copy",
+      "skillPath": "skills/ab-testing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "ad-creative": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "c0c5f47151b84f3c15bd073085a68f367386e5e7932ec4036dcfa25aa1c39fa2",
+      "installMode": "copy",
+      "skillPath": "skills/ad-creative/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "ads-strategy": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "5d9284126f949653cccae2959ee3612bcf5459a606cc66bcb1a8eff2689b7a7d",
+      "installMode": "copy",
+      "skillPath": "skills/ads-strategy/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "ai-search": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "9d96815d1c9fe923fd7275c8f96209ff9e9f3d4a2e589ad2ced0c5b813acf4b5",
+      "installMode": "copy",
+      "skillPath": "skills/ai-search/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "analytics-tracking": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "637ad264dc8a8827e8f3e5c4602ee1de6e5f06ef04dabbfd851fb95eac0f8d9d",
+      "installMode": "copy",
+      "skillPath": "skills/analytics-tracking/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "article-writer": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "52d686469313b7b8c391a21d6663bb41fadd5a0fa5ad55af394713df7c228182",
+      "installMode": "copy",
+      "skillPath": "skills/article-writer/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "aso": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "7de54838f04a6403ebfdbf60b7260759fa56f3fd89fdb97c98ea8e7db3219e6d",
+      "installMode": "copy",
+      "skillPath": "skills/aso/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "backlinks": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "200507ed8cca902bfbb1b621d98f371fd04aa2c6a39aa55a6ea5e225df6ce16c",
+      "installMode": "copy",
+      "skillPath": "skills/backlinks/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "brand-voice": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "93fd48d19cd94340944ed6cc4fd8e0f1642f9c0726e84026e0622173af4719bb",
+      "installMode": "copy",
+      "skillPath": "skills/brand-voice/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "business-profile": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "3b45a1acbb4e72b07d0636b6518e3131713e1371d4cadf2c32df5f5bd374d3e7",
+      "installMode": "copy",
+      "skillPath": "skills/business-profile/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "community-marketing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "015242cfab9cc9d3e8176a8c56f56820eb91a9c63885f7a8fdd231a06d0c6795",
+      "installMode": "copy",
+      "skillPath": "skills/community-marketing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "competitors": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "ea15b06874920a518ca887c05313e5eee9ca17716b6f41d9e781440ee1866365",
+      "installMode": "copy",
+      "skillPath": "skills/competitors/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "content-brief": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "6a4c815dc23866d503b2e16f868be87f5a0d7fe8db2b35bf6bc0ac3f302925d3",
+      "installMode": "copy",
+      "skillPath": "skills/content-brief/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "content-quality": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "3fdb602f43749dccd57dc04dd307f16695e75670af5a3beb4d0e0411a83b1609",
+      "installMode": "copy",
+      "skillPath": "skills/content-quality/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "copy-editing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "bf94f33a13439010f48a5cf1ff71141319741155b8b29cca091740568014ec9e",
+      "installMode": "copy",
+      "skillPath": "skills/copy-editing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "41358a63c8b55d2b2e542a2609e95964174e411d46ac2164bace4f2f39a04d0c",
+      "installMode": "copy",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "cro": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "6e1a38bd4932b8ecba58db18bd2b7242ae8ef431b3e01540fe59a0426457605a",
+      "installMode": "copy",
+      "skillPath": "skills/cro/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "customer-research": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "a7047dfa8e0e2479239c113faafab72ad8a8c6fbb0cbc311951966f9f8cdeb87",
+      "installMode": "copy",
+      "skillPath": "skills/customer-research/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "ecommerce-seo": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "90931286a5cf990320f1b2be3c72ff6dea1aa090803b19ca69e146a125104d11",
+      "installMode": "copy",
+      "skillPath": "skills/ecommerce-seo/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "email-marketing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "44e085338a0b94e08442b6ecc5aed9cea7eae15a699391beafda664123dfe3f5",
+      "installMode": "copy",
+      "skillPath": "skills/email-marketing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "google-ads": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "1d3a54e4c1234f77400d9bdfa67a9cb735fe1f5edec3298087ca744c6d4fb3e5",
+      "installMode": "copy",
+      "skillPath": "skills/google-ads/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "google-data": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "2c214f3556a1425a944d737f6afedda44bcf37c0aa6022cb3fb0b6243ea292f5",
+      "installMode": "copy",
+      "skillPath": "skills/google-data/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "influencer-marketing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "8d98c7c37eab8f04a4f475c78558fd5fafbf6cc1b9967af73550a35abc70fcc2",
+      "installMode": "copy",
+      "skillPath": "skills/influencer-marketing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "keyword-research": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "06eb2e11165d9a6aae62d02928d53314beadd0ba2252e7d09f4140fc2add909e",
+      "installMode": "copy",
+      "skillPath": "skills/keyword-research/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "launch": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "29fb7acd731ff079a5d092d85fc4f24806df7cde563e9a75789b6e55e69d5a75",
+      "installMode": "copy",
+      "skillPath": "skills/launch/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "linkedin-ads": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "3828520997f3bacfe15ae4d3c6e252e92d58786c6b19657a9374ac27e889d0e7",
+      "installMode": "copy",
+      "skillPath": "skills/linkedin-ads/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "local-seo": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "9b786c271f2d3c073031c27f0ef4194fa1fee25f9d45be01d3cc19f2006a6ab8",
+      "installMode": "copy",
+      "skillPath": "skills/local-seo/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "marketing-ideas": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "c97d210e3b28f33cfa4348768582d9dcf111ef10c12510b5b88997a23ad60afc",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-ideas/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "marketing-plan": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "5bb1c6c8466042ce0796b85fca2d2429cb60b3bcfeddbf1c87fbb90e1bc9392a",
+      "installMode": "copy",
+      "skillPath": "skills/marketing-plan/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "meta-ads": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "385c490ba6cafbdf38691665c0c06c0d8175fbcea87c1176046738b60711adb4",
+      "installMode": "copy",
+      "skillPath": "skills/meta-ads/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "multilingual-content": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "29dd17a9e7eb5ea2a275ab92dd362e8a9299fb5690ab602bb9ef96f99fd92e27",
+      "installMode": "copy",
+      "skillPath": "skills/multilingual-content/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "offers-lead-magnets": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "2e505d2570bbcb12e8c15f4344a4fd8fbd2b08b86175a2d02e1cde9b041c4645",
+      "installMode": "copy",
+      "skillPath": "skills/offers-lead-magnets/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "om": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "6447c8b2e18bf477817c52618a8acccab8cc73aa870038184585f25058c0da09",
+      "installMode": "copy",
+      "skillPath": "skills/om/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "openmarketer": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "1d27f3ed89f26e4b1e07f20de7a83e5a84357653cbdfd245129f0f1ccf95e116",
+      "installMode": "copy",
+      "skillPath": "skills/openmarketer/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "pricing": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "b35ef1530187b16e91f817dc06251af43c65c40a1bb1a64d4f502fc0ef045c98",
+      "installMode": "copy",
+      "skillPath": "skills/pricing/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "programmatic-seo": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "1a0a725f5ee0a1a65df53749296680079f5a272e84f56573a3e768a0237d4da6",
+      "installMode": "copy",
+      "skillPath": "skills/programmatic-seo/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "public-relations": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "073dffdb2442affd3333b1d772c285eb73182da2f57c395a9b806cc86fe8e75b",
+      "installMode": "copy",
+      "skillPath": "skills/public-relations/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "referrals": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "495546576aeeabbf9b5928c0442fd0a7653248688ad8bd5f4f2ecce062030c6a",
+      "installMode": "copy",
+      "skillPath": "skills/referrals/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "region-playbook": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "18a722c6db24635ea013d4ee4c83bbfb2cb675251846c7458a6d2710e2748366",
+      "installMode": "copy",
+      "skillPath": "skills/region-playbook/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "reporting": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "1bcd8352ef6f0f87c8e7e1700b62e8ee9a8719f123a481e89dfbc96829f369eb",
+      "installMode": "copy",
+      "skillPath": "skills/reporting/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "retention": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "c0c82868f2e5d6122150476847f783dd253b1c1e882120af805e548239dec9a7",
+      "installMode": "copy",
+      "skillPath": "skills/retention/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "schema-markup": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "aadcc176f80a420750848ea0eb2bef72025e0e708635af5f063305069908dad4",
+      "installMode": "copy",
+      "skillPath": "skills/schema-markup/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "seo-audit": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "dcb69fcfd3ba27da15ff6284cd0d2b1e93f86f0736f488539e8ac2f213a4862f",
+      "installMode": "copy",
+      "skillPath": "skills/seo-audit/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "seo-drift": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "602a2c4d616490900acf65d19292793bc1bedd97df4071dad794cceb64e40940",
+      "installMode": "copy",
+      "skillPath": "skills/seo-drift/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "seo-international": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "ce378cd565a76a6461894503e15713d4a82ceeeede842a835512a11733c73891",
+      "installMode": "copy",
+      "skillPath": "skills/seo-international/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "seo-page": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "2982564c60a64059f094024ce40638f82508147a6b27e5abec8e743633b9442f",
+      "installMode": "copy",
+      "skillPath": "skills/seo-page/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "seo-technical": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "f2313c23fea7bfba8e21821b84886ffb6c8ecce9f66486df624630cac33a45d1",
+      "installMode": "copy",
+      "skillPath": "skills/seo-technical/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "short-video-script": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "38c3fbd328a220b240b4c16fa154cea29b8c434b19af61c7eb72d600bf97c934",
+      "installMode": "copy",
+      "skillPath": "skills/short-video-script/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "site-architecture": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "ec37be11aa84df2acd79fe0d0d1d3c782a9c4dbfce283c0079f2ae493082da79",
+      "installMode": "copy",
+      "skillPath": "skills/site-architecture/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "sms-whatsapp": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "f131d8e2cac5447953365334a8dd46e3a583e161af77577730004f269e148a1d",
+      "installMode": "copy",
+      "skillPath": "skills/sms-whatsapp/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "social-batch": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "2f628b9dcacc633601defcd7a563a8e2ab3feffcec9dc53af1a4592d4f445728",
+      "installMode": "copy",
+      "skillPath": "skills/social-batch/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "social-media": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "dd42d52239d581294171a5862dfbbcb0b7ef8b1d0d858fc71b164af78109c1a7",
+      "installMode": "copy",
+      "skillPath": "skills/social-media/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "tiktok-ads": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "3394cd26fc9b75ef5b538111ff000a0fe2c5fd528aa9f5005f51b5f471cecb86",
+      "installMode": "copy",
+      "skillPath": "skills/tiktok-ads/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "utm-attribution": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "d68697abf829b82ae6da9f81e155e2305023746073e0ed63efdc594abade2447",
+      "installMode": "copy",
+      "skillPath": "skills/utm-attribution/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "video-content": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "2e57fd5f2d187d8258e1c7639c9f231bffd4a5bce780ef08282be72564ea0e08",
+      "installMode": "copy",
+      "skillPath": "skills/video-content/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    },
+    "whatsapp-business": {
+      "commit": "6ed5f3e91769b9e27c9fc4626ff5a4ad1f667e6c",
+      "computedHash": "bca905612de5fe79fd7b2f3254398818f661d6b298c978b3d380eb082d455ce7",
+      "installMode": "copy",
+      "skillPath": "skills/whatsapp-business/SKILL.md",
+      "source": "ashishpatel546/openmarketer",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

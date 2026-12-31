@@ -6,12 +6,13 @@ import { SiFacebook, SiLinkedin } from 'react-icons/si'
 import { FiArrowUpRight, FiMail, FiPhone, FiMapPin } from 'react-icons/fi'
 import Logo from './Logo'
 
+/** An icon appears once its profile URL is filled in; also add it to `sameAs` in lib/site.ts. */
 const socials = [
-  { label: 'LinkedIn', href: '#', Icon: SiLinkedin },
-  { label: 'Instagram', href: '#', Icon: GrInstagram },
-  { label: 'YouTube', href: '#', Icon: RiYoutubeFill },
-  { label: 'Facebook', href: '#', Icon: SiFacebook },
-]
+  { label: 'LinkedIn', href: '', Icon: SiLinkedin },
+  { label: 'Instagram', href: '', Icon: GrInstagram },
+  { label: 'YouTube', href: '', Icon: RiYoutubeFill },
+  { label: 'Facebook', href: '', Icon: SiFacebook },
+].filter((s) => s.href)
 
 const platforms = [
   {
@@ -58,7 +59,7 @@ const Footer = () => {
               launch.
             </p>
 
-            <div className="mt-7 flex items-center gap-3">
+            <div className="mt-7 flex items-center gap-3 empty:hidden">
               {socials.map(({ label, href, Icon }) => (
                 <a
                   key={label}

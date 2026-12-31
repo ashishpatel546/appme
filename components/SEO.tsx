@@ -1,49 +1,61 @@
-import Head from 'next/head';
+import Head from 'next/head'
+import { absoluteUrl, organizationSchema } from '@/lib/site'
 
 interface SEOProps {
-  title: string;
-  description: string;
-  keywords?: string;
-  ogImage?: string;
-  ogUrl?: string;
+  title: string
+  description: string
+  /** Site path, starting with a slash. Used for the canonical and share URLs. */
+  path: string
+  /** Structured data for this page, added next to the Organization entry */
+  schema?: object[]
+  noindex?: boolean
 }
 
-export default function SEO({ 
-  title, 
-  description, 
-  keywords = "AppMe Soft, AppMe Soft Pvt Ltd, ChargeVeta, EV charging software, charging station management, OCPP, Colegios, Growny, free PDF tools, software development, school management system, IT consulting, cloud architecture, web development, mobile apps",
-  ogImage = "/assets/images/about1.jpg",
-  ogUrl = "https://appme.in"
-}: SEOProps) {
-  // WhatsApp and Facebook require absolute URLs for images
-  const absoluteImageUrl = ogImage.startsWith('http') ? ogImage : `https://appme.in${ogImage}`;
+const OG_IMAGE = absoluteUrl('/og-image.png')
+
+export default function SEO({ title, description, path, schema = [], noindex = false }: SEOProps) {
+  const url = absoluteUrl(path)
+  const jsonLd = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [organizationSchema, ...schema],
+  }).replace(/</g, '\\u003c')
 
   return (
     <Head>
       <title>{title}</title>
       <meta name="description" content={description} />
-      <meta name="keywords" content={keywords} />
-      <meta name="author" content="AppMe Soft Pvt Ltd" />
       <meta name="viewport" content="width=device-width, initial-scale=1" />
-      <meta name="robots" content="index, follow" />
-      
-      {/* Open Graph / Facebook */}
+      <meta
+        name="robots"
+        content={noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large'}
+      />
+
+      {/* Open Graph: WhatsApp, LinkedIn, Facebook */}
       <meta property="og:type" content="website" />
-      <meta property="og:url" content={ogUrl} />
+      <meta property="og:url" content={url} />
       <meta property="og:title" content={title} />
       <meta property="og:description" content={description} />
-      <meta property="og:image" content={absoluteImageUrl} />
-      <meta property="og:site_name" content="AppMe Soft Pvt Ltd" />
+      <meta property="og:image" content={OG_IMAGE} />
+      <meta property="og:image:width" content="1200" />
+      <meta property="og:image:height" content="630" />
+      <meta
+        property="og:image:alt"
+        content="AppMe Soft: software for EV charging, schools, cloud and AI"
+      />
+      <meta property="og:site_name" content="AppMe Soft" />
+      <meta property="og:locale" content="en_IN" />
 
-      {/* Twitter */}
-      <meta property="twitter:card" content="summary_large_image" />
-      <meta property="twitter:url" content={ogUrl} />
-      <meta property="twitter:title" content={title} />
-      <meta property="twitter:description" content={description} />
-      <meta property="twitter:image" content={absoluteImageUrl} />
+      {/* X reads the title, description and image from the Open Graph tags */}
+      <meta name="twitter:card" content="summary_large_image" />
 
-      {/* Canonical URL */}
-      <link rel="canonical" href={ogUrl} />
+      {!noindex && <link rel="canonical" href={url} />}
+      {!noindex && (
+        <script
+          key="jsonld"
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: jsonLd }}
+        />
+      )}
     </Head>
-  );
+  )
 }

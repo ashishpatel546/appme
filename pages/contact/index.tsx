@@ -7,6 +7,7 @@ import Footer from '@/components/Footer'
 import PageHeader from '@/components/PageHeader'
 import Reveal from '@/components/Reveal'
 import SEO from '@/components/SEO'
+import { breadcrumbSchema } from '@/lib/site'
 
 const WHATSAPP_NUMBER = '917838160389'
 
@@ -56,6 +57,7 @@ const Contact = () => {
     message: '',
   })
   const [sent, setSent] = useState(false)
+  const [showMap, setShowMap] = useState(false)
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
@@ -89,9 +91,10 @@ ${formData.message}`
   return (
     <>
       <SEO
-        title="Contact Us — AppMe Soft Pvt Ltd."
-        description="Talk to AppMe Soft about ChargeVeta EV charging, Colegios school management, product development, cloud and AI engineering. Call, email or send us a message on WhatsApp."
-        ogUrl="https://appme.in/contact"
+        title="Contact AppMe Soft | Software Company in Delhi"
+        description="Call, email or WhatsApp AppMe Soft in Delhi for a ChargeVeta or Colegios demo, a new software build, or cloud, DevOps and AI help."
+        path="/contact"
+        schema={[breadcrumbSchema('Contact', '/contact')]}
       />
 
       <Navbar />
@@ -352,13 +355,27 @@ ${formData.message}`
                     <FiArrowUpRight className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </a>
                 </div>
-                <iframe
-                  title="Map showing AppMe Soft's office in Dayalpur, Delhi"
-                  src="https://www.google.com/maps?q=Dayalpur,+Delhi+110090,+India&output=embed"
-                  className="h-[300px] w-full border-0 mdl:h-[400px]"
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                />
+                {showMap ? (
+                  <iframe
+                    title="Map showing AppMe Soft's office in Dayalpur, Delhi"
+                    src="https://www.google.com/maps?q=Dayalpur,+Delhi+110090,+India&output=embed"
+                    className="h-[300px] w-full border-0 mdl:h-[400px]"
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  />
+                ) : (
+                  <div className="grid h-[300px] place-items-center p-6 text-center mdl:h-[400px]">
+                    <div>
+                      <button type="button" onClick={() => setShowMap(true)} className="btn-primary">
+                        <FiMapPin size={17} />
+                        Show the map
+                      </button>
+                      <p className="mx-auto mt-4 max-w-xs text-[14px] leading-relaxed text-ink/60">
+                        The map comes from Google, so we load it only when you ask.
+                      </p>
+                    </div>
+                  </div>
+                )}
               </div>
             </Reveal>
           </div>

@@ -18,6 +18,7 @@ import Reveal from '@/components/Reveal'
 import Journey from '@/components/Journey'
 import CTABand from '@/components/CTABand'
 import SEO from '@/components/SEO'
+import { breadcrumbSchema } from '@/lib/site'
 
 const capabilities = [
   { Icon: FiCloud, label: 'Cloud architecture', tint: 'bg-brand-blue/10 text-brand-blue' },
@@ -56,9 +57,10 @@ const About = () => {
   return (
     <>
       <SEO
-        title="About Us — AppMe Soft Pvt Ltd."
-        description="How AppMe Soft grew from a services team into a product company building ChargeVeta EV charging software, Colegios school management, cloud infrastructure and AI systems from Delhi, India."
-        ogUrl="https://appme.in/about"
+        title="About AppMe Soft | Software Product Company in Delhi"
+        description="How AppMe Soft, formerly Sologence Technologies, grew from a services team in Delhi into the company behind ChargeVeta and Colegios."
+        path="/about"
+        schema={[breadcrumbSchema('About', '/about')]}
       />
 
       <Navbar />
@@ -95,7 +97,7 @@ const About = () => {
                   <div className="relative h-[300px] overflow-hidden rounded-3xl shadow-lift mdl:h-[420px]">
                     <Image
                       src="/assets/images/about1.jpg"
-                      alt="The AppMe Soft team at work"
+                      alt="Developers working on laptops around a shared table"
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"
@@ -182,7 +184,7 @@ const About = () => {
                   <div className="relative h-[300px] overflow-hidden rounded-3xl shadow-lift mdl:h-[420px]">
                     <Image
                       src="/assets/images/about2.jpg"
-                      alt="Engineers reviewing an architecture diagram"
+                      alt="Overhead view of laptops, phones and notes on a work table"
                       fill
                       sizes="(max-width: 1024px) 100vw, 50vw"
                       className="object-cover"

@@ -3,11 +3,14 @@ import Link from 'next/link'
 import { FiArrowUpRight, FiArrowDown } from 'react-icons/fi'
 import HeroScene from './HeroScene'
 import { ChargeVetaMark } from './ChargeVeta'
+import productsData from '@/public/data/products.json'
+
+const liveProducts = productsData.filter((p) => p.status === 'live').length
 
 const proof = [
   { v: '3', l: 'Years building', c: 'text-brand-blue' },
   { v: '100+', l: 'Clients served', c: 'text-brand-green' },
-  { v: '7', l: 'Products shipped', c: 'text-brand-saffron' },
+  { v: String(liveProducts), l: 'Products shipped', c: 'text-brand-saffron' },
 ]
 
 const Hero = () => {
