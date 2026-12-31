@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import SectionTitle from './SectionTitle'
-import Reveal from './Reveal'
 import journeyData from '@/public/data/journey.json'
 
 const accents = [
@@ -11,9 +10,6 @@ const accents = [
 
 const Journey = () => {
   const [activeYear, setActiveYear] = useState(journeyData[0].id)
-  const activeIndex = journeyData.findIndex((d) => d.id === activeYear)
-  const activeData = journeyData[activeIndex]
-  const accent = accents[activeIndex % accents.length]
 
   return (
     <section id="journey" className="section-y bg-surface-2">
@@ -26,7 +22,7 @@ const Journey = () => {
 
         <div className="mt-14 grid gap-8 lgl:grid-cols-12 lgl:gap-10">
           {/* Year selector */}
-          <div className="lgl:col-span-4">
+          <div className="min-w-0 lgl:col-span-4">
             <div
               className="flex gap-3 overflow-x-auto pb-2 no-scrollbar lgl:flex-col lgl:overflow-visible lgl:pb-0"
               role="tablist"
@@ -38,7 +34,10 @@ const Journey = () => {
                 return (
                   <button
                     key={data.id}
+                    id={`journey-tab-${data.id}`}
+                    type="button"
                     role="tab"
+                    aria-controls={`journey-panel-${data.id}`}
                     aria-selected={isActive}
                     onClick={() => setActiveYear(data.id)}
                     className={`group flex min-h-[64px] shrink-0 items-center gap-4 rounded-2xl border px-5 py-4 text-left transition-all duration-400 ease-out-expo lgl:w-full ${
@@ -74,40 +73,50 @@ const Journey = () => {
             </div>
           </div>
 
-          {/* Active panel */}
-          <div className="lgl:col-span-8">
-            <Reveal key={activeYear} direction="fade">
-              <article className="relative h-full overflow-hidden rounded-3xl border border-ink/[0.07] bg-white p-7 shadow-soft mdl:p-10">
-                <span className="absolute inset-x-0 top-0 h-1 bg-tricolor" aria-hidden="true" />
-
-                <span
-                  className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-mono text-[10.5px] uppercase tracking-[0.2em] ${accent.soft} ${accent.text}`}
+          {/* Every year stays in the HTML, so search engines can read all of it */}
+          <div className="min-w-0 lgl:col-span-8">
+            {journeyData.map((data, i) => {
+              const a = accents[i % accents.length]
+              return (
+                <article
+                  key={data.id}
+                  id={`journey-panel-${data.id}`}
+                  role="tabpanel"
+                  aria-labelledby={`journey-tab-${data.id}`}
+                  hidden={data.id !== activeYear}
+                  className="relative h-full animate-fade-in overflow-hidden rounded-3xl border border-ink/[0.07] bg-white p-7 shadow-soft mdl:p-10"
                 >
-                  {activeData.year}
-                </span>
+                  <span className="absolute inset-x-0 top-0 h-1 bg-tricolor" aria-hidden="true" />
 
-                <h3 className="mt-5 font-display text-2xl font-bold text-ink mdl:text-3xl">
-                  {activeData.title}
-                </h3>
-
-                <div className="mt-5 space-y-4">
-                  {activeData.paragraphs.map((para, index) => (
-                    <p key={index} className="text-[15px] leading-relaxed text-ink/65 mdl:text-base/6">
-                      {para}
-                    </p>
-                  ))}
-                </div>
-
-                {activeData.highlight && (
-                  <p
-                    className={`mt-6 border-l-2 pl-4 text-[15px] font-medium leading-relaxed ${accent.text}`}
-                    style={{ borderColor: 'currentColor' }}
+                  <span
+                    className={`inline-flex items-center gap-2 rounded-full px-3.5 py-1.5 font-mono text-[10.5px] uppercase tracking-[0.2em] ${a.soft} ${a.text}`}
                   >
-                    {activeData.highlight}
-                  </p>
-                )}
-              </article>
-            </Reveal>
+                    {data.year}
+                  </span>
+
+                  <h3 className="mt-5 font-display text-2xl font-bold text-ink mdl:text-3xl">
+                    {data.title}
+                  </h3>
+
+                  <div className="mt-5 space-y-4">
+                    {data.paragraphs.map((para, index) => (
+                      <p key={index} className="text-[15px] leading-relaxed text-ink/65 mdl:text-base/6">
+                        {para}
+                      </p>
+                    ))}
+                  </div>
+
+                  {data.highlight && (
+                    <p
+                      className={`mt-6 border-l-2 pl-4 text-[15px] font-medium leading-relaxed ${a.text}`}
+                      style={{ borderColor: 'currentColor' }}
+                    >
+                      {data.highlight}
+                    </p>
+                  )}
+                </article>
+              )
+            })}
           </div>
         </div>
       </div>

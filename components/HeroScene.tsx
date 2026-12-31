@@ -183,6 +183,7 @@ const HeroScene = () => {
               alt=""
               width={30}
               height={30}
+              loading="eager"
               className="h-[30px] w-[30px] object-contain"
             />
             <span className="font-display text-[15px] font-bold text-ink">Colegios</span>

@@ -9,14 +9,16 @@ import Process from '@/components/Process'
 import CTABand from '@/components/CTABand'
 import Footer from '@/components/Footer'
 import SEO from '@/components/SEO'
+import { websiteSchema } from '@/lib/site'
 
 export default function Home() {
   return (
     <>
       <SEO
-        title="AppMe Soft Pvt Ltd — Software products, cloud and AI engineering"
-        description="AppMe Soft Pvt Ltd is a product-driven software company in Delhi. We build ChargeVeta, an end-to-end EV charging platform, Colegios AI-enabled school management, AI and automation products, plus cloud and data engineering — and run them after launch."
-        ogUrl="https://appme.in"
+        title="AppMe Soft | EV Charging &amp; School Software Company, Delhi"
+        description="Delhi software company behind ChargeVeta for EV charging and Colegios for school management. We also build and run cloud, data and AI systems."
+        path="/"
+        schema={[websiteSchema]}
       />
 
       <Navbar />

@@ -15,8 +15,9 @@ import Footer from '@/components/Footer'
 import PageHeader from '@/components/PageHeader'
 import Reveal from '@/components/Reveal'
 import SEO from '@/components/SEO'
+import { breadcrumbSchema } from '@/lib/site'
 
-const LAST_UPDATED = '5 September 2026'
+const LAST_UPDATED = '31 December 2026'
 
 /** Section ids drive both the sticky contents rail and the in-page anchors. */
 const sections = [
@@ -84,10 +85,10 @@ const Privacy = () => {
   return (
     <>
       <SEO
-        title="Privacy Policy — AppMe Soft Pvt Ltd."
-        description="How AppMe Soft Private Limited collects, uses and protects personal information on appme.in — what we store, what we don't, and how to exercise your rights under India's DPDP Act."
-        ogUrl="https://appme.in/privacy"
-        keywords="AppMe Soft privacy policy, data protection, DPDP Act, personal data, Colegios privacy"
+        title="Privacy Policy | AppMe Soft"
+        description="What personal information AppMe Soft collects on appme.in, how it is used and protected, and your rights under India's DPDP Act."
+        path="/privacy"
+        schema={[breadcrumbSchema('Privacy Policy', '/privacy')]}
       />
 
       <Navbar />
@@ -466,6 +467,10 @@ const Privacy = () => {
                       {
                         n: 'WhatsApp (Meta)',
                         d: 'Carries messages you choose to send us from the contact form or the floating button. Meta handles that message under its own privacy policy, and we cannot change how it does so.',
+                      },
+                      {
+                        n: 'Google Maps',
+                        d: 'Shows our office on the contact page, and loads only if you press the button to show it. Google then handles that request under its own privacy policy and may set its own cookies.',
                       },
                       {
                         n: 'Our hosting provider',

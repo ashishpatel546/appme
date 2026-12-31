@@ -129,7 +129,7 @@ export const Navbar = () => {
       {/* Mobile drawer */}
       <div
         className={`fixed inset-0 z-60 mdl:hidden ${showMenu ? 'pointer-events-auto' : 'pointer-events-none'}`}
-        aria-hidden={!showMenu}
+        inert={!showMenu}
       >
         <div
           onClick={() => setShowMenu(false)}

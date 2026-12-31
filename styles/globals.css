@@ -1,5 +1,8 @@
 @import 'tailwindcss';
 
+/* Skill docs, not site code: their words would become unused utilities */
+@source not '../.claude';
+
 /* next/font sets --ff-* on the app wrapper, not :root, so these must be inlined
    into each utility rather than resolved once as :root variables. */
 @theme inline {
